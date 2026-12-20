@@ -1,0 +1,1 @@
+SELECT q.libelle, COUNT(r.note) AS nb_reponses, ROUND(AVG(r.note),2) AS moyenne, ROUND(100.0*SUM(CASE WHEN r.note>=4 THEN 1 ELSE 0 END)/NULLIF(COUNT(r.note),0),2) AS satisfaction_pct FROM question q LEFT JOIN reponse r ON r.question_id=q.id GROUP BY q.id,q.libelle;

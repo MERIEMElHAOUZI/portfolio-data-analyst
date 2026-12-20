@@ -1,36 +1,44 @@
-# 📊 Data Science & Data Analytics Portfolio — Meriem ELHAOUZI
+# 📊 Data Science & Data Analytics Portfolio
+## Meriem ELHAOUZI
 
-### Data Analyst Junior | Machine Learning | Deep Learning | Databases | Business Intelligence | BI |
+Étudiante en deuxième année de Master Mathématiques et Analyse des Données, à la recherche d'un stage PFE en Data Science, Data Analytics ou Intelligence Artificielle.
+
+## 🎯 Domaines d'intérêt
+
+- Data Analysis & Data Visualization
+- Machine Learning
+- Deep Learning
+- Business Intelligence
+- Statistiques et mathématiques appliquées
+- Bases de données relationnelles
+
+## 💻 Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1)
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-008080)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite)
 ![NoSQL](https://img.shields.io/badge/NoSQL-47A248)
 ![R](https://img.shields.io/badge/R-276DC3?logo=r)
+## 📂 Mes projets
 
-## 👩‍💻 À propos de moi
+| Projet | Description |
+|---|---|
+| [01 - Satisfaction universitaire](./01-satisfaction-universitaire) | Analyse statistique des enquêtes de satisfaction |
+| [02 - Analyse bancaire](./02-analyse-bancaire) | Exploration et analyse des données bancaires |
+| [03 - Performance commerciale](./03-performance-commerciale) | Analyse des ventes et indicateurs de performance |
+| [04 - Machine Learning](./04-machine-learning-churn) | Prédiction de l'attrition des clients |
+| [05 - Deep Learning](./05-deep-learning-images) | Classification automatique d'images |
+| [06 - Bases de données](./06-bases-de-donnees-enquetes) | Modélisation relationnelle et requêtes SQL |
 
-Étudiante en deuxième année de Master Mathématiques
-et Analyse des Données, spécialisée en Data Analysis.
+## 📈 Objectif professionnel
 
-Passionnée par la Data Science, le Machine Learning,
-le Deep Learning, les bases de données et la
-Business Intelligence.
-
-Ma formation associe les mathématiques appliquées,
-les statistiques, la programmation informatique,
-la modélisation prédictive et la visualisation
-des données.
-
-🎯 Objectif : intégrer une équipe Data dans le cadre
-d'un stage PFE et contribuer à des projets d'analyse,
-de modélisation et d'aide à la décision.
+Mettre en pratique mes connaissances en mathématiques, statistiques et informatique pour résoudre des problématiques concrètes grâce à l'analyse des données et à l'intelligence artificielle.
 
 ## 🛠️ Compétences techniques
 
@@ -49,114 +57,17 @@ de modélisation et d'aide à la décision.
 | Développement Web | Django, PHP, JavaScript |
 | Outils | Git, GitHub, Jupyter Notebook |
 
----
+## 📌 À propos des projets
 
-## 📂 Mes projets Data Analytics
+Ces projets de démonstration sont destinés à l'apprentissage et à la mise en pratique des méthodes de Data Science. Les données synthétiques ne représentent pas des organisations réelles.
 
-### 01 — Analyse de la satisfaction universitaire
+## 🤝 Opportunités
 
-**Objectif :** analyser la satisfaction des étudiants
-et identifier les axes d'amélioration des services
-universitaires.
+À la recherche d'un stage PFE dans les domaines suivants :
 
-- Analyse exploratoire des données
-- Statistiques descriptives
-- Calcul des indicateurs de satisfaction
-- Visualisation et interprétation
-
-**Technologies :** Python, Pandas, SQL, Matplotlib.
-
-![Satisfaction universitaire](01-satisfaction-universitaire/outputs/graphique.png)
-
-[📁 Consulter le projet](01-satisfaction-universitaire)
-
-[📓 Notebook Python](01-satisfaction-universitaire/analyse.ipynb)
-
-[🗃️ Requêtes SQL](01-satisfaction-universitaire/requetes.sql)
-
----
-
-### 02 — Analyse des données bancaires et chèques
-
-**Objectif :** explorer les transactions bancaires,
-identifier les tendances et analyser les rejets.
-
-- Analyse des transactions
-- Calcul des indicateurs financiers
-- Analyse des taux de rejet
-- Visualisation des résultats
-
-**Technologies :** Python, Pandas, SQLite, SQL.
-
-![Analyse bancaire](02-analyse-bancaire/outputs/graphique.png)
-
-[📁 Consulter le projet](02-analyse-bancaire)
-
-[📓 Notebook Python](02-analyse-bancaire/analyse.ipynb)
-
-[🗃️ Requêtes SQL](02-analyse-bancaire/requetes.sql)
-
----
-
-### 03 — Analyse de la performance commerciale
-
-**Objectif :** analyser les ventes, le chiffre
-d'affaires et la rentabilité pour faciliter
-la prise de décision.
-
-- Analyse des performances commerciales
-- Calcul des KPI
-- Analyse du chiffre d'affaires
-- Analyse de la marge brute
-- Comparaison des catégories de produits
-
-**Technologies :** Python, Pandas, SQL, Matplotlib.
-
-![Performance commerciale](03-performance-commerciale/outputs/graphique.png)
-
-[📁 Consulter le projet](03-performance-commerciale)
-
-[📓 Notebook Python](03-performance-commerciale/analyse.ipynb)
-
-[🗃️ Requêtes SQL](03-performance-commerciale/requetes.sql)
-
----
-
-## ⚙️ Exécution des projets
-
-Installer les bibliothèques nécessaires :
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-Dans le dossier du projet choisi, exécuter :
-
-```bash
-python analyse.py
-```
-
-Les résultats sont disponibles dans le dossier
-`outputs`.
-
-Les fichiers CSV peuvent également être importés
-dans Power BI.
-
-## 📌 À propos des données
-
-Ces trois projets sont des démonstrations réalisées
-avec des données synthétiques et une assistance IA.
-Les résultats ne représentent aucune organisation réelle.
-
----
-
-## 🤝 Opportunités professionnelles
-
-- Stage PFE Data Analyst
+- Data Analyst
+- Data Scientist
+- Machine Learning
 - Business Intelligence
-- Analyse statistique
-- Reporting et Data Visualization
 
----
-
-*Transforming data into actionable insights.*
+Merci de votre visite !
